@@ -1,0 +1,7 @@
+.sala{
+    display: flex;
+    justify-content: space-around;
+}
+li{
+    font-size: 20px;
+}
